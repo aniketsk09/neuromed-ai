@@ -269,7 +269,21 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ---
 
-## 🙏 Acknowledgments
+## � Project Status
+
+- **Status:** Active development
+- **Production readiness:** Prototype / research use only
+- **Planned improvements:** add OAuth, AI model integration, and enhanced user analytics
+
+---
+
+## 💬 Support
+
+If you need help or want to report an issue, please open a GitHub issue in this repository. For feature requests, add a label like `enhancement` or `discussion`.
+
+---
+
+## �🙏 Acknowledgments
 
 - [Next.js](https://nextjs.org/) — The React Framework
 - [shadcn/ui](https://ui.shadcn.com/) — Beautifully designed components
